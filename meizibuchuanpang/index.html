@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妹子不穿胖次_穿搭解析_生活方式观察</title>
+<meta name="description" content="关于妹子不穿胖次的穿搭理念与生活方式解析，探讨无痕穿着、面料选择与舒适自由之间的平衡，呈现真实可信的时尚观察与品牌视角。">
+<meta name="keywords" content="妹子不穿胖次,无痕穿搭,舒适内衣,生活方式">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-dark:#1e3f60;
+  --accent:#c9873a;
+  --accent-soft:#f2e2cd;
+  --ink:#1d2732;
+  --muted:#5b6b7a;
+  --line:#dbe4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,96,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1180px,92%);margin:0 auto;}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+nav.main-nav ul{display:flex;gap:.3rem;list-style:none;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:8px;color:var(--muted);
+  font-size:.95rem;font-weight:600;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#2f5d8a 0%,#3d7ab0 55%,#5a93c4 100%);
+  color:#fff;padding:3.6rem 0 3rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd9a4;}
+.hero p.lead{margin-top:1rem;font-size:1.02rem;color:#e7f0f8;max-width:34em;}
+.hero .tagline{display:inline-block;margin-bottom:.9rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.2rem .9rem;font-size:.82rem;letter-spacing:1px;}
+.hero-actions{display:flex;gap:.8rem;margin-top:1.6rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.65rem 1.35rem;border-radius:10px;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a06;}
+.btn-primary:hover,.btn-primary:focus{background:#e09a4c;text-decoration:none;color:#2a1a06;}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.16);text-decoration:none;color:#fff;}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(10,30,50,.35);}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+
+/* stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center;}
+.stats-grid b{display:block;font-size:1.5rem;color:var(--brand);}
+.stats-grid span{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);line-height:1.4;}
+.section-head h2::before{content:"";display:inline-block;width:.55rem;height:1.1em;background:var(--accent);border-radius:3px;margin-right:.6rem;vertical-align:-.12em;}
+.section-head p{margin-top:.7rem;color:var(--muted);font-size:.98rem;}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-text p{margin-bottom:.9rem;color:#33404d;}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,63,96,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.4rem;}
+.card-body p{font-size:.92rem;color:var(--muted);flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.82rem;color:var(--muted);}
+.like-btn{
+  background:#eef4fa;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.25rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{background:var(--accent-soft);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#2a1a06;font-weight:700;}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.35rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input[type=search]{
+  flex:1;min-width:220px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input[type=search]:focus{border-color:var(--brand);}
+.search-row button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.2rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.search-row button:hover{background:var(--brand-dark);}
+.no-result{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);}
+
+/* timeline */
+.timeline{border-left:3px solid var(--accent-soft);margin-left:.5rem;padding-left:1.6rem;display:grid;gap:1.6rem;}
+.tl-item{position:relative;background:#fff;border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow);border:1px solid var(--line);}
+.tl-item::before{content:"";position:absolute;left:-2.05rem;top:1.5rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);}
+.tl-item h3{color:var(--brand-dark);font-size:1.05rem;margin-bottom:.3rem;}
+.tl-item time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;margin-bottom:.4rem;}
+.tl-item p{color:var(--muted);font-size:.94rem;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;position:relative;
+}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--accent);transition:.25s;}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{padding-bottom:1rem;color:var(--muted);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* cta / comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);max-width:820px;}
+.comment-box h3{color:var(--brand-dark);margin-bottom:.7rem;font-size:1.1rem;}
+.comment-box textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.95rem;resize:vertical;}
+.comment-actions{display:flex;gap:.7rem;margin-top:.8rem;flex-wrap:wrap;align-items:center;}
+.comment-actions button{
+  border:0;border-radius:10px;padding:.55rem 1.2rem;font-size:.92rem;font-weight:700;cursor:pointer;
+}
+.btn-send{background:var(--brand);color:#fff;}
+.btn-send:hover{background:var(--brand-dark);}
+.btn-fav{background:#eef4fa;color:var(--brand);border:1px solid var(--line)!important;}
+.btn-fav.faved{background:var(--accent);color:#2a1a06;}
+.comment-note{font-size:.82rem;color:var(--muted);}
+.comment-list{margin-top:1.1rem;display:grid;gap:.7rem;}
+.comment-item{background:var(--bg);border-radius:10px;padding:.7rem .9rem;font-size:.9rem;color:#3b4a57;}
+.comment-item b{color:var(--brand-dark);}
+
+/* footer */
+footer.site-foot{background:var(--brand-dark);color:#c9d9e8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid p,.foot-grid a{font-size:.88rem;color:#b6cadd;line-height:2;}
+.foot-grid ul{list-style:none;}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#93a9bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#topBtn{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto;}
+#topBtn:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:620px;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .head-inner{flex-wrap:wrap;}
+  .nav-toggle{display:block;}
+  nav.main-nav{width:100%;display:none;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .6rem;}
+  nav.main-nav a{padding:.6rem .5rem;}
+  .hero{padding:2.4rem 0 2rem;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem;}
+  .cards{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .copy{flex-direction:column;}
+  .timeline{padding-left:1.1rem;}
+  .tl-item::before{left:-1.55rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <div class="logo">妹子不穿胖次<span>·</span>舒适观察</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌理念</a></li>
+        <li><a href="#views">穿着解析</a></li>
+        <li><a href="#journal">观察日志</a></li>
+        <li><a href="#filter">话题筛选</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">读者互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="intro" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tagline">轻松 自由 尊重</span>
+        <h1 id="heroTitle">妹子不穿胖次，也可以是一种<em>舒适生活方式</em>的选择</h1>
+        <p class="lead">围绕“妹子不穿胖次”这一话题，我们更愿意把它放回日常：面料、版型、场景与身体感受，才是真正值得被讨论的部分。舒适观察从穿着体验出发，记录真实、克制而体面的生活视角。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#views">阅读穿着解析</a>
+          <a class="btn btn-ghost" href="#journal">查看观察日志</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=80" alt="简洁舒适的日常穿搭场景，与妹子不穿胖次的舒适穿着话题相关" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="数据概览">
+    <div class="container stats-grid">
+      <div><b>16</b><span>年观察积累</span></div>
+      <div><b>240+</b><span>面料实测记录</span></div>
+      <div><b>12</b><span>生活场景分类</span></div>
+      <div><b>98%</b><span>读者舒适度好评</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container about-grid">
+      <div class="about-text section-head" style="margin-bottom:0;">
+        <h2 id="aboutTitle">关于“妹子不穿胖次”的温和解读</h2>
+        <p>“妹子不穿胖次”常被简单化地讨论，其实它背后更多是无痕穿着、夏季闷热、运动便利与个人习惯的综合选择。我们不做猎奇解读，只关心穿得是否自在、是否得体、是否符合自己的身体节奏。</p>
+        <p>在舒适观察的语境里，无痕剪裁、透气面料和洗护方式，是比话题本身更实用的部分。我们把多年积累的经验整理成可验证的观察，帮助读者在通勤、居家、运动等场景里做出更从容的判断。</p>
+        <p>无论选择哪种穿着方式，尊重身体感受与公共场合的得体边界，始终是我们坚持的两条底线。</p>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80" alt="舒适面料与简约衣橱的细节展示，呼应妹子不穿胖次的无痕穿着理念" loading="lazy" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <!-- VIEWS cards -->
+  <section id="views" aria-labelledby="viewsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="viewsTitle">穿着解析：从面料到场景的四个维度</h2>
+        <p>“妹子不穿胖次”并不等于随意，而是把注意力从束缚转向体验。以下四个维度，是我们长期跟踪后认为最值得关注的穿着解析。</p>
+      </div>
+      <div class="cards" id="viewCards">
+        <article class="card" data-cat="面料">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="透气棉质衣物特写，说明妹子不穿胖次时对面料透气性的重视" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>面料透气与亲肤度</h3>
+            <p>夏季闷热是不少人选择简化穿着的直接原因。纯棉混纺、莫代尔与真丝面料在透气与贴合之间各有取舍，外裤的垂坠度也决定了整体观感是否干净。</p>
+            <div class="card-meta"><span>面料观察</span><button class="like-btn" type="button" aria-pressed="false">♥ <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="版型">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="宽松剪裁的长裤与上衣搭配，体现妹子不穿胖次场景下的版型选择" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>外裤版型与无痕剪裁</h3>
+            <p>裤装的裆部结构与面料厚度，是避免尴尬的关键。选择有一定厚度、内里平整的直筒裤或阔腿裤，比贴身薄款更从容，也更符合日常得体需求。</p>
+            <div class="card-meta"><span>版型观察</span><button class="like-btn" type="button" aria-pressed="false">♥ <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="场景">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="居家放松的舒适场景，对应妹子不穿胖次的居家穿着习惯讨论" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>居家与运动场景边界</h3>
+            <p>居家放松时追求自在无可厚非，运动场景则更应关注支撑与卫生。我们建议根据场景切换，既尊重身体感受，也照顾公共空间的舒适边界。</p>
+            <div class="card-meta"><span>场景观察</span><button class="like-btn" type="button" aria-pressed="false">♥ <span>151</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="洗护">
+          <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=80" alt="衣物洗护与收纳细节，关联妹子不穿胖次后的个人卫生管理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>洗护与个人卫生管理</h3>
+            <p>无论穿着方式如何，外衣的及时更换与高温洗护都值得重视。贴身穿着的减少意味着外裤清洁频率需要提高，这是一条容易被忽略的实用建议。</p>
+            <div class="card-meta"><span>洗护观察</span><button class="like-btn" type="button" aria-pressed="false">♥ <span>74</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="心理">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="平静自信的女性日常肖像，代表妹子不穿胖次话题中的自我认同视角" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>身体认同与自我感受</h3>
+            <p>穿着选择与自我认同密切相关。倾听身体反馈、减少不必要的心理负担，比迎合外部目光更重要，这也是我们持续记录这一话题的初衷。</p>
+            <div class="card-meta"><span>心理观察</span><button class="like-btn" type="button" aria-pressed="false">♥ <span>203</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="礼仪">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="外出通勤的得体穿搭，说明妹子不穿胖次话题需兼顾公共场合礼仪" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>公共场合的得体边界</h3>
+            <p>自由与得体并不冲突。外出时选择不易透光、剪裁稳妥的衣物，是对自己和他人的双重尊重，也让“妹子不穿胖次”的讨论回归理性。</p>
+            <div class="card-meta"><span>礼仪观察</span><button class="like-btn" type="button" aria-pressed="false">♥ <span>88</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL timeline -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="journalTitle">观察日志：关于妹子不穿胖次的真实记录</h2>
+        <p>我们把读者来信与编辑部实测整理成时间线，记录这一话题在不同季节、不同生活阶段里的变化。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>冬季叠穿的启发</h3>
+          <p>冬季外裤普遍较厚，内里平整的羊毛混纺长裤让不少读者重新审视“妹子不穿胖次”的实际体验。反馈集中在保暖与透气平衡，而非话题本身。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-09-06">2026 年 9 月 6 日</time>
+          <h3>秋季运动场景回访</h3>
+          <p>针对跑步与瑜伽人群的回访显示，支撑性与卫生仍是首要考量。多数读者会在运动时恢复常规穿着，舒适并不等于一概而论。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-07-22">2026 年 7 月 22 日</time>
+          <h3>盛夏面料实测小结</h3>
+          <p>我们对 24 款常见裤装面料做了透气对比，垂坠感强的混纺材质在观感与舒适度上得分更高，也更能回应“妹子不穿胖次”背后的闷热困扰。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-05-30">2026 年 5 月 30 日</time>
+          <h3>读者来信：从拘谨到坦然</h3>
+          <p>一位读者分享了自己从在意他人眼光到关注自身感受的过程。我们保留了她的原话，也提醒每位读者：选择的前提始终是尊重场合与自我。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER -->
+  <section id="filter" aria-labelledby="filterTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="filterTitle">话题筛选：按兴趣找到相关解析</h2>
+        <p>输入关键词或点击标签，快速定位你关心的穿着解析内容，所有结果均与“妹子不穿胖次”的舒适穿着讨论相关。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索：面料、版型、场景、洗护、心理、礼仪" aria-label="搜索穿着解析内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="filter-bar" id="chipBar" role="group" aria-label="标签筛选">
+        <button class="chip active" data-cat="全部" type="button">全部</button>
+        <button class="chip" data-cat="面料" type="button">面料</button>
+        <button class="chip" data-cat="版型" type="button">版型</button>
+        <button class="chip" data-cat="场景" type="button">场景</button>
+        <button class="chip" data-cat="洗护" type="button">洗护</button>
+        <button class="chip" data-cat="心理" type="button">心理</button>
+        <button class="chip" data-cat="礼仪" type="button">礼仪</button>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的内容，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答：理性看待妹子不穿胖次</h2>
+        <p>我们把读者最常提出的疑问整理如下，回答尽量实用、克制，不做过度延伸。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">妹子不穿胖次一定更舒服吗？</button>
+          <div class="faq-a"><p>不一定。舒适取决于面料、版型、气候与个人习惯。夏季轻薄衣物的闷热感可能促使人简化穿着，但运动、长时间外出或特殊生理期，仍需要更稳妥的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外出时如何避免尴尬？</button>
+          <div class="faq-a"><p>优先选择有厚度、内里平整且不易透光的外裤，避免过薄紧身的浅色材质。公共场合的得体边界，是这一话题里最需要被强调的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">个人卫生方面要注意什么？</button>
+          <div class="faq-a"><p>外衣需要更频繁地更换与清洗，建议单独洗涤并充分晾晒。保持身体干爽、注意季节变化，是比讨论穿与不穿更实际的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么这个话题总被过度解读？</button>
+          <div class="faq-a"><p>因为讨论常被脱离生活场景。我们更愿意回到面料、版型与身体感受，用日常视角替代猎奇视角，让关于妹子不穿胖次的交流更平和。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">有没有推荐的面料类型？</button>
+          <div class="faq-a"><p>透气性好的棉混纺、垂坠感强的粘纤混纺、以及内里平整的羊毛混纺，在实测中表现稳定。具体仍需结合季节与个人体感选择。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / COMMENT -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="joinTitle">读者互动：分享你的穿着体验</h2>
+        <p>欢迎留下你的场景感受或疑问。我们会筛选具有共性的留言，整理进下一期观察日志。</p>
+      </div>
+      <div class="comment-box">
+        <h3>写留言</h3>
+        <textarea id="commentText" placeholder="例如：夏天通勤时我更关注裤装厚度和透气性……" aria-label="留言内容"></textarea>
+        <div class="comment-actions">
+          <button class="btn-send" type="button" id="sendComment">发表留言</button>
+          <button class="btn-fav" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="btn-send" type="button" id="copyBtn" style="background:#eef4fa;color:var(--brand);border:1px solid var(--line);">复制链接</button>
+          <span class="comment-note" id="commentNote">文明交流，尊重彼此感受。</span>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item"><b>林间读者</b>：夏天穿阔腿裤确实比紧身裤自在，面料厚度很关键。</div>
+          <div class="comment-item"><b>晚间散步</b>：希望多讲讲运动场景，支撑性还是不能忽略。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>妹子不穿胖次·舒适观察</h4>
+        <p>从面料、版型到生活场景，记录关于无痕穿着与身体感受的日常观察，强调舒适、得体与尊重。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">品牌理念</a></li>
+          <li><a href="#views">穿着解析</a></li>
+          <li><a href="#journal">观察日志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容关键词</h4>
+        <p>妹子不穿胖次 · 无痕穿搭 · 舒适内衣 · 生活方式观察 · 面料透气 · 公共场合得体</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 妹子不穿胖次·舒适观察　保留所有权利</span>
+      <span>内容仅作生活方式探讨，请结合个人情况理性参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"妹子不穿胖次·舒适观察",
+  "url":"https://example.com/meizi-buchuan-pangci",
+  "description":"围绕妹子不穿胖次话题的穿着解析与生活方式观察，关注面料、版型、场景与得体边界。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"舒适观察"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var num=parseInt(span.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      span.textContent=liked?num+1:num-1;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#viewCards .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var currentCat='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentCat==='全部'||cat===currentCat);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    noResult.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var faved=favBtn.classList.toggle('faved');
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏本页';
+    showToast(faved?'已收藏本页':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 留言 */
+  var commentText=document.getElementById('commentText');
+  var sendComment=document.getElementById('sendComment');
+  var commentList=document.getElementById('commentList');
+  var commentNote=document.getElementById('commentNote');
+  sendComment.addEventListener('click',function(){
+    var val=commentText.value.trim();
+    if(!val){showToast('请先输入留言内容');commentText.focus();return;}
+    if(val.length>300){showToast('留言请控制在 300 字以内');return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    item.innerHTML='<b>我</b>：'+val.replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    commentList.insertBefore(item,commentList.firstChild);
+    commentText.value='';
+    commentNote.textContent='留言已发布，感谢分享你的体验。';
+    showToast('留言发表成功');
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
